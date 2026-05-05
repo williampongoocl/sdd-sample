@@ -1,0 +1,22 @@
+{
+  "chat.agent.enabled": true,
+  "chat.subagents.allowInvocationsFromSubagents": true,
+  "chat.customAgentInSubagent.enabled": true,
+  "chat.useCustomAgentHooks": true,
+  "chat.useCustomizationsInParentRepositories": true,
+  "chat.promptFilesLocations": {
+    ".github/prompts": true
+  },
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true
+  },
+  "chat.agentFilesLocations": {
+    ".github/agents": true
+  },
+  "chat.agentSkillsLocations": {
+    ".github/skills": true
+  },
+  "chat.hookFilesLocations": {
+    ".github/hooks": true
+  }
+}
